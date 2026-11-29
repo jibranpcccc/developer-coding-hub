@@ -1,5 +1,25 @@
 [
   {
+    "id": "the-odin-project-discord",
+    "title": "The Odin Project",
+    "category": "Frontend & Fullstack",
+    "platform": "Discord",
+    "memberCount": 328000,
+    "description": "A premier community helping self-taught developers master fullstack JavaScript, HTML/CSS, React, Node.js, and modern software engineering fundamentals with hands-on mentor support.",
+    "joinUrl": "https://discord.gg/theodinproject",
+    "tags": [
+      "fullstack",
+      "javascript",
+      "react",
+      "nodejs",
+      "mentorship"
+    ],
+    "verified": true,
+    "featured": true,
+    "lastUpdated": "2026-11-29",
+    "isTodaysPick": true
+  },
+  {
     "id": "generative-ai-wa",
     "title": "Generative AI Engineering Guild",
     "category": "AI & ML",
@@ -17,7 +37,7 @@
     "verified": true,
     "featured": true,
     "lastUpdated": "2026-11-26",
-    "isTodaysPick": true
+    "isTodaysPick": false
   },
   {
     "id": "llm-practitioners-tg",
@@ -994,26 +1014,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-12"
-  },
-  {
-    "id": "the-odin-project-discord",
-    "title": "The Odin Project",
-    "category": "Frontend & Fullstack",
-    "platform": "Discord",
-    "memberCount": 328000,
-    "description": "A premier community helping self-taught developers master fullstack JavaScript, HTML/CSS, React, Node.js, and modern software engineering fundamentals with hands-on mentor support.",
-    "joinUrl": "https://discord.gg/theodinproject",
-    "tags": [
-      "fullstack",
-      "javascript",
-      "react",
-      "nodejs",
-      "mentorship"
-    ],
-    "verified": true,
-    "featured": true,
-    "lastUpdated": "2026-09-03",
-    "isTodaysPick": false
   },
   {
     "id": "reactiflux-discord",
