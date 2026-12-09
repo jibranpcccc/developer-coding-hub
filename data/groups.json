@@ -1,5 +1,25 @@
 [
   {
+    "id": "cncf-community",
+    "title": "CNCF Official Community Hub",
+    "category": "DevOps & Cloud",
+    "platform": "Official Community",
+    "memberCount": 115000,
+    "description": "The Cloud Native Computing Foundation server hosting Kubernetes, Prometheus, Envoy, Helm, OpenTelemetry, and ArgoCD contributors and operators.",
+    "joinUrl": "https://community.cncf.io/",
+    "tags": [
+      "kubernetes",
+      "cncf",
+      "cloud-native",
+      "prometheus",
+      "helm"
+    ],
+    "verified": true,
+    "featured": true,
+    "lastUpdated": "2026-12-09",
+    "isTodaysPick": true
+  },
+  {
     "id": "typescript-discord",
     "title": "TypeScript Community",
     "category": "Frontend & Fullstack",
@@ -16,7 +36,7 @@
     "verified": true,
     "featured": true,
     "lastUpdated": "2026-12-08",
-    "isTodaysPick": true
+    "isTodaysPick": false
   },
   {
     "id": "fullstack-masters-wa",
@@ -1113,26 +1133,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-12"
-  },
-  {
-    "id": "cncf-community",
-    "title": "CNCF Official Community Hub",
-    "category": "DevOps & Cloud",
-    "platform": "Official Community",
-    "memberCount": 115000,
-    "description": "The Cloud Native Computing Foundation server hosting Kubernetes, Prometheus, Envoy, Helm, OpenTelemetry, and ArgoCD contributors and operators.",
-    "joinUrl": "https://community.cncf.io/",
-    "tags": [
-      "kubernetes",
-      "cncf",
-      "cloud-native",
-      "prometheus",
-      "helm"
-    ],
-    "verified": true,
-    "featured": true,
-    "lastUpdated": "2026-09-03",
-    "isTodaysPick": false
   },
   {
     "id": "reddit-devops",

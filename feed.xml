@@ -7,10 +7,17 @@
     <link>https://jibranpcccc.github.io/developer-coding-hub/</link>
     <description>Fresh curated directory of verified developer communities across Python, JavaScript, DevOps, Web3, and AI/ML.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 07:17:42 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:58:27 GMT</lastBuildDate>
     <atom:link rel="self" type="application/rss+xml" href="https://jibranpcccc.github.io/developer-coding-hub/feed.xml" />
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/publish" />
-                                                                                                                                                                                                                                                                                                    <item>
+                                                                                                                                                                                                                                                                                                        <item>
+      <title>📅 Today's Fresh Pick: CNCF Official Community Hub (Official Community)</title>
+      <link>https://community.cncf.io/</link>
+      <guid isPermaLink="false">https://jibranpcccc.github.io/developer-coding-hub/#cncf-community-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 06:58:27 GMT</pubDate>
+      <description>Newly verified community added to Developer &amp; Coding Communities Hub: The Cloud Native Computing Foundation server hosting Kubernetes, Prometheus, Envoy, Helm, OpenTelemetry, and ArgoCD contributors and operators.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: TypeScript Community (Discord)</title>
       <link>https://discord.gg/typescript</link>
       <guid isPermaLink="false">https://jibranpcccc.github.io/developer-coding-hub/#typescript-discord-2026-12-08</guid>
@@ -176,13 +183,6 @@
       <link>https://news.ycombinator.com</link>
       <guid isPermaLink="false">https://jibranpcccc.github.io/developer-coding-hub/#developer-coding-hub-forum-20261031-1-2026-11-06</guid>
       <pubDate>Fri, 06 Nov 2026 06:00:05 GMT</pubDate>
-      <description>Newly verified community added to Developer &amp; Coding Communities Hub: Y Combinator's flagship intellectual community discussing software engineering, science, and startup mechanics.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: Hacker News Community (Forum)</title>
-      <link>https://news.ycombinator.com</link>
-      <guid isPermaLink="false">https://jibranpcccc.github.io/developer-coding-hub/#developer-coding-hub-forum-20261031-1-2026-11-05</guid>
-      <pubDate>Thu, 05 Nov 2026 07:31:12 GMT</pubDate>
       <description>Newly verified community added to Developer &amp; Coding Communities Hub: Y Combinator's flagship intellectual community discussing software engineering, science, and startup mechanics.</description>
     </item>
   </channel>
