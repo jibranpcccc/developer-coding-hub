@@ -1,5 +1,25 @@
 [
   {
+    "id": "reddit-devops",
+    "title": "r/devops Community",
+    "category": "DevOps & Cloud",
+    "platform": "Reddit",
+    "memberCount": 395000,
+    "description": "DevOps, SRE, and Infrastructure Engineering forum exploring CI/CD pipelines, GitOps, observability metrics, platform engineering, and multi-cloud strategies.",
+    "joinUrl": "https://www.reddit.com/r/devops/",
+    "tags": [
+      "reddit",
+      "devops",
+      "sre",
+      "cicd",
+      "gitops"
+    ],
+    "verified": true,
+    "featured": true,
+    "lastUpdated": "2026-12-10",
+    "isTodaysPick": true
+  },
+  {
     "id": "cncf-community",
     "title": "CNCF Official Community Hub",
     "category": "DevOps & Cloud",
@@ -17,7 +37,7 @@
     "verified": true,
     "featured": true,
     "lastUpdated": "2026-12-09",
-    "isTodaysPick": true
+    "isTodaysPick": false
   },
   {
     "id": "typescript-discord",
@@ -1133,26 +1153,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-12"
-  },
-  {
-    "id": "reddit-devops",
-    "title": "r/devops Community",
-    "category": "DevOps & Cloud",
-    "platform": "Reddit",
-    "memberCount": 395000,
-    "description": "DevOps, SRE, and Infrastructure Engineering forum exploring CI/CD pipelines, GitOps, observability metrics, platform engineering, and multi-cloud strategies.",
-    "joinUrl": "https://www.reddit.com/r/devops/",
-    "tags": [
-      "reddit",
-      "devops",
-      "sre",
-      "cicd",
-      "gitops"
-    ],
-    "verified": true,
-    "featured": false,
-    "lastUpdated": "2026-09-03",
-    "isTodaysPick": false
   },
   {
     "id": "devops-engineers-tg",
